@@ -1,0 +1,7 @@
+“Meow” (a recording of Silas the cat) by Dan Crosby (Dcrosby).
+Original: https://commons.wikimedia.org/wiki/File:Meow.ogg
+License: Creative Commons Attribution-ShareAlike 3.0 Unported
+https://creativecommons.org/licenses/by-sa/3.0/
+
+meow.wav was resampled to mono PCM and adjusted for consistent volume.
+The adapted audio is distributed under the same license.

@@ -1,0 +1,14 @@
+林间鸟鸣 / birdsong.wav
+Birdsong morning 01 by Martin Thurnherr (Matutinho).
+https://commons.wikimedia.org/wiki/File:Birdsong_morning_01.ogg
+Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+The app version excerpts the recording, adjusts equalization and volume, and crossfades the loop.
+That adapted recording is distributed under the same license.
+
+海浪声 / ocean.wav
+Oceanwavescrushing by Luftrum.
+https://commons.wikimedia.org/wiki/File:Oceanwavescrushing.ogg
+Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+The app version excerpts the recording, adjusts equalization and volume, and crossfades the loop.

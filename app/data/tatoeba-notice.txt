@@ -1,0 +1,5 @@
+Tatoeba, English CC0 sentence export, 2026-12-05.
+Public domain dedication: https://creativecommons.org/publicdomain/zero/1.0/
+Download and format: https://tatoeba.org/en/downloads
+Snapshot endpoint: https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_CC0.tsv.bz2
+The original sentence identifier is displayed on each card that uses a Tatoeba example.
